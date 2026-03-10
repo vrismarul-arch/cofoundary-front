@@ -1,0 +1,115 @@
+/* ================= MODAL CONTAINER ================= */
+.ant-modal-content {
+  border-radius: 12px !important;
+  padding: 0 !important;
+  background: #0f172a; /* dark slate */
+  color: #e5e7eb;
+}
+
+.ant-modal-header {
+  border-radius: 12px 12px 0 0 !important;
+  background: #020617; /* deep dark */
+}
+
+.ant-modal-title {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: #f8fafc;
+}
+
+/* ================= MODAL BODY ================= */
+.ant-modal-body {
+  padding: 24px !important;
+}
+
+/* ================= INPUT FIX ================= */
+.ant-input-status-error:not(.ant-input-disabled):not(.ant-input-borderless).ant-input {
+  background-color: #000000 ;
+}
+
+/* ================= INPUTS ================= */
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector {
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  border: 1px solid #334155 !important;
+  background: #000000 !important;
+  color: #e5e7eb !important;
+  font-size: 14px;
+}
+
+/* Placeholder */
+.ant-input::placeholder {
+  color: #64748b !important;
+}
+
+/* Hover */
+.ant-input:hover,
+.ant-input-affix-wrapper:hover,
+.ant-select-selector:hover {
+  border-color: #3b82f6 !important;
+}
+
+/* Focus */
+.ant-input:focus,
+.ant-input-affix-wrapper-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* ================= LABELS ================= */
+.ant-form-item-label > label {
+  font-weight: 500 !important;
+  color: #cbd5f5 !important;
+}
+
+.ant-form-item-required::before {
+  color: #ef4444 !important;
+}
+
+/* ================= BUTTONS ================= */
+.ant-btn-primary {
+  height: 38px !important;
+  border-radius: 8px !important;
+  background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+  border: none !important;
+  font-weight: 600;
+}
+
+.ant-btn-primary:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+}
+
+.ant-btn-default {
+  height: 38px !important;
+  border-radius: 8px !important;
+  background: #020617 !important;
+  border: 1px solid #334155 !important;
+  color: #e5e7eb !important;
+}
+
+.ant-btn-default:hover {
+  border-color: #3b82f6 !important;
+  color: #3b82f6 !important;
+}
+
+/* ================= SELECT DROPDOWN ================= */
+.ant-select-dropdown {
+  background: #020617 !important;
+  border: 1px solid #1e293b;
+}
+
+.ant-select-item {
+  color: #e5e7eb !important;
+}
+
+.ant-select-item-option-active {
+  background: #1e293b !important;
+}
+
+.ant-select-item-option-selected {
+  background: #2563eb !important;
+  color: #ffffff !important;
+}

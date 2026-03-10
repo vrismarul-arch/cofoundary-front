@@ -1,0 +1,72 @@
+/* Container */
+/* Container - Center Responsive */
+.thankyou-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 80vh;
+  width: 100%;
+  padding: 0 20px;
+}
+    
+/* Animated Title */
+.cf-review-title {
+  font-size: 34px;
+  font-weight: bold;
+  color: #d4c897;
+  margin-bottom: 12px;
+  animation: fadeInDrop 0.7s ease-in-out;
+}
+
+/* Subtitle */
+.thankyou-subtext {
+  font-size: 16px;
+  color: #e0d5b8;
+  margin-top: 10px;
+}
+
+/* Description below */
+.cf-thank-message {
+  margin-top: 10px;
+  color: #ffffff;
+  opacity: 0.85;
+  font-size: 15px;
+  max-width: 450px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Button Styling */
+.cf-buttons {
+  margin-top: 30px;
+}
+
+.cf-btn-next {
+  background: linear-gradient(135deg, #e0c27b, #b79848);
+  border: none;
+  color: #1c1c1c;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+}
+
+.cf-btn-next:hover {
+  background: linear-gradient(135deg, #ffd98f, #d7ab34);
+  transform: translateY(-4px);
+}
+
+/* Animation */
+@keyframes fadeInDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

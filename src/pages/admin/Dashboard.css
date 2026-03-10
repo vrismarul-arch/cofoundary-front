@@ -1,0 +1,21 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.dashboard-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  color: #d4c897;
+}
+
+.fc-daygrid-event {
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.fc-daygrid-event:hover {
+  transform: scale(1.04);
+  opacity: 0.9;
+}

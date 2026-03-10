@@ -1,0 +1,100 @@
+/* ---------------------------------------------------------
+ * FORM STYLING ONLY — CoFoundryFlow Step 4
+ * Dark Theme | High Visibility Inputs
+ * --------------------------------------------------------- */
+
+/* IMPORT FONT - Raleway */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&display=swap');
+
+/* Form Card Container */
+.cf-form-card {
+    background: rgba(20,20,20,0.88);
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #d4c897;
+    box-shadow: 0 0 18px rgba(212,200,151,0.3);
+    margin-top: 20px;
+}
+
+/* Form Labels */
+.ant-form-item-label > label {
+    color: #d4c897 !important;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Input + Select */
+.ant-input{
+    background: #111 !important;
+    border: 1px solid #444 !important;
+    color: #fff !important;
+    font-size: 14px;
+    border-radius: 8px !important;
+    padding: 8px 10px;
+}
+.ant-input,
+.ant-select-selector,
+textarea.ant-input {
+    background: #111 !important;
+    border: 1px solid #444 !important;
+    color: #fff !important;
+    font-size: 14px;
+    border-radius: 8px !important;
+    padding: 8px 10px;
+}
+
+.ant-input:hover,
+.ant-select-selector:hover {
+    border-color: #d4c897 !important;
+}
+
+/* Select dropdown arrow */
+.ant-select-arrow {
+    color: #d4c897 !important;
+}
+
+/* Radio Buttons */
+.ant-radio-wrapper span {
+    color: #eee !important;
+}
+
+.ant-radio-checked .ant-radio-inner {
+    border-color: #d4c897 !important;
+    background-color: #d4c897 !important;
+}
+
+/* Placeholder Text */
+::placeholder {
+    color: #999 !important;
+    opacity: 0.8 !important;
+}
+
+/* Buttons Area */
+.cf-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+}
+
+.cf-btn-back {
+    background: #222 !important;
+    border: 1px solid #555 !important;
+    color: #fff !important;
+    border-radius: 8px;
+}
+
+.cf-btn-confirm {
+    background: #d4c897 !important;
+    color: #000 !important;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0 20px;
+}
+
+/* Mobile Fix */
+@media (max-width: 650px) {
+    .cf-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
