@@ -10,7 +10,12 @@
   border-radius: 12px 12px 0 0 !important;
   background: #020617; /* deep dark */
 }
-
+:where(.css-dev-only-do-not-override-kk2c0l).ant-radio-wrapper span.ant-radio+*{
+  color: black !important;
+}
+.color-label{
+  color: black !important;
+}
 .ant-modal-title {
   font-size: 18px !important;
   font-weight: 600 !important;
